@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+APE02/codigo/comunicacion/*.txt
