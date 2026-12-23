@@ -1,0 +1,11 @@
+id,destino_km,carga_7001,carga_7002,worker,origen,tiempo_ms,espera_ms,motivo
+1,6.5,0,0,7001,ia,1414,1516,El worker 7001 está más cerca del destino.
+2,3.0,1,0,7001,ia,1768,2787,"El worker 7001 está más cercano y tiene menos pedidos en cola, por lo que puede entregar el pedido antes."
+3,13.0,2,0,7002,ia,1408,3698,El worker 7002 está más cerca y no tiene pedidos en cola.
+4,1.4,2,1,7001,ia,1283,4484,El worker 7001 tiene menos pedidos en cola y está más cerca del destino.
+5,10.7,3,1,7002,ia,1578,5565,El worker 7002 está más cerca y tiene menos pedidos en cola.
+6,7.3,3,2,7001,ia,1294,6362,"El worker 7001, aunque tiene más pedidos en cola, está más cerca del destino."
+7,1.2,2,1,7001,ia,1658,7524,"El worker 7001 está más cerca y tiene menos pedidos en cola, por lo que es más probable que entregue el pedido antes."
+8,10.1,3,1,7002,ia,1305,8333,El worker 7002 tiene menos pedidos en cola y está más cerca del destino.
+9,0.7,2,2,7001,ia,1800,9637,"El worker 7001 está más cerca y tiene menos pedidos en cola, por lo que es más probable que entregue el pedido antes."
+10,8.7,3,2,7001,ia,1350,10490,"El worker 7001 está más cerca y tiene menos pedidos en cola, por lo que probablemente entregue este pedido antes."

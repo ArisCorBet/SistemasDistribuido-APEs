@@ -1,0 +1,11 @@
+id,destino_km,carga_7001,carga_7002,worker,origen,tiempo_ms,espera_ms,motivo
+1,6.5,0,0,7001,reglas,0,103,Regla: costo = carga*2 + distancia = 3.5
+2,3.0,1,0,7001,reglas,0,7,Regla: costo = carga*2 + distancia = 2.0
+3,13.0,2,0,7002,reglas,0,11,Regla: costo = carga*2 + distancia = 2.0
+4,1.4,2,1,7001,reglas,0,16,Regla: costo = carga*2 + distancia = 5.6
+5,10.7,3,1,7002,reglas,0,20,Regla: costo = carga*2 + distancia = 6.3
+6,7.3,3,2,7001,reglas,0,24,Regla: costo = carga*2 + distancia = 10.3
+7,1.2,4,2,7001,reglas,0,29,Regla: costo = carga*2 + distancia = 9.8
+8,10.1,5,2,7002,reglas,0,33,Regla: costo = carga*2 + distancia = 8.9
+9,0.7,5,3,7001,reglas,0,38,Regla: costo = carga*2 + distancia = 12.3
+10,8.7,6,3,7002,reglas,0,44,Regla: costo = carga*2 + distancia = 12.3

@@ -1,0 +1,35 @@
+services:
+  worker1:
+    build: .
+    container_name: worker1
+    networks:
+      delivery_net:
+        ipv4_address: 172.30.0.11
+    environment:
+      WORKER_ID: "7001"
+      PUERTO: "7001"
+      POSICION_KM: "3"
+      SEG_POR_KM: "${SEG_POR_KM:-0.5}"
+    ports:
+      - "7001:7001"
+
+  worker2:
+    build: .
+    container_name: worker2
+    networks:
+      delivery_net:
+        ipv4_address: 172.30.0.12
+    environment:
+      WORKER_ID: "7002"
+      PUERTO: "7002"
+      POSICION_KM: "15"
+      SEG_POR_KM: "${SEG_POR_KM:-0.5}"
+    ports:
+      - "7002:7002"
+
+networks:
+  delivery_net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24
