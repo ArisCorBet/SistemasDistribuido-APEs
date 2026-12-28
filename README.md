@@ -23,5 +23,6 @@ Cada carpeta tiene el reporte en PDF, un README con la explicación de la práct
 | [APE07](APE07) | Análisis comparativo de algoritmos de sincronización | Investigación teórica | Sin código |
 | [APE09](APE09) | Algoritmos de exclusión mutua distribuida: centralizado, Ricart-Agrawala y anillo de token | Python (multiprocessing) | [codigo/](APE09/codigo) |
 | [APE10](APE10) | Elección de coordinador con el Algoritmo Bully | Java | [codigo/](APE10/codigo) |
+| [APE11](APE11) | Tolerancia a fallas bizantinas: consenso por votación sobre el agregador de noticias | Java, Docker | [Repositorio APE11](https://github.com/ArisCorBet/APE11) |
 
 El APE05 y el APE06 son las dos partes de un mismo sistema de monitoreo de flota logística.
