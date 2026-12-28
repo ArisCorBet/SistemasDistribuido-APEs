@@ -21,5 +21,6 @@ Cada carpeta tiene el reporte en PDF, un README con la explicación de la práct
 | [APE05](APE05) | Capa IoT con MQTT, SQLite y un puente hacia RabbitMQ | Python, Mosquitto, RabbitMQ, SQLite, Docker | [codigo/](APE05/codigo) |
 | [APE06](APE06) | Microservicios con RabbitMQ y Spring Boot | Java, Spring Boot, RabbitMQ, Python, Docker | [codigo/](APE06/codigo) |
 | [APE07](APE07) | Análisis comparativo de algoritmos de sincronización | Investigación teórica | Sin código |
+| [APE09](APE09) | Algoritmos de exclusión mutua distribuida: centralizado, Ricart-Agrawala y anillo de token | Python (multiprocessing) | [codigo/](APE09/codigo) |
 
 El APE05 y el APE06 son las dos partes de un mismo sistema de monitoreo de flota logística.
