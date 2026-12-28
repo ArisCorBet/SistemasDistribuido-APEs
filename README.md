@@ -20,5 +20,6 @@ Cada carpeta tiene el reporte en PDF, un README con la explicación de la práct
 | [APE04](APE04) | Asignación de pedidos con IPC, sockets TCP y un agente de IA | Python, Docker, Ollama | [codigo/](APE04/codigo) |
 | [APE05](APE05) | Capa IoT con MQTT, SQLite y un puente hacia RabbitMQ | Python, Mosquitto, RabbitMQ, SQLite, Docker | [codigo/](APE05/codigo) |
 | [APE06](APE06) | Microservicios con RabbitMQ y Spring Boot | Java, Spring Boot, RabbitMQ, Python, Docker | [codigo/](APE06/codigo) |
+| [APE07](APE07) | Análisis comparativo de algoritmos de sincronización | Investigación teórica | Sin código |
 
 El APE05 y el APE06 son las dos partes de un mismo sistema de monitoreo de flota logística.
